@@ -14,7 +14,7 @@ public class RulesetPlayData
     public int Mode { get; set; }
     [MemoryAddress("[+0x38]+0x68")]
     public ushort MaxCombo { get; set; }
-    [MemoryAddress("[+0x44]+0xFC")]
+    [MemoryAddress("[+0x44]+0xF8")]
     public virtual int Score { get; set; }
     public virtual int ScoreV2 { get => Score; set => Score = value; }
     [MemoryAddress("[+0x38]+0x88")]
